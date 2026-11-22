@@ -220,7 +220,11 @@ function timeline(){
 function timelineList(){
   const list = items();
   if(!list.length) return `<div class="empty">Nothing tagged for ${TRIP.people[who]} yet.</div>`;
-  let h = `<div class="legend"><span>✅ booked</span><span>❓ need details</span><span>⚠️ to book</span><span>💡 idea</span></div>`, cur = "";
+  const feed = who==="all" ? "everyone" : who, nm = who==="all" ? "the whole trip" : TRIP.people[who]+"'s trip";
+  const calUrl = "webcal://" + location.host + location.pathname.replace(/index\.html$/,"") + "cal-" + feed + ".ics";
+  let h = `<a class="btn" style="width:100%;justify-content:center;padding:11px;margin-bottom:6px;background:var(--hero);color:#fff;border-color:var(--hero)" href="${calUrl}">📅 Add ${nm} to my Calendar</a>
+    <p class="meta" style="text-align:center;margin:0 0 10px">Stays, flights, transfers + activities, with maps. Updates automatically.</p>
+    <div class="legend"><span>✅ booked</span><span>❓ need details</span><span>⚠️ to book</span><span>💡 idea</span></div>`, cur = "";
   list.forEach(i => {
     if(i.date !== cur){ cur = i.date; h += `<div class="day">${fmtDay(cur)}<small>${gmt(i.tz)}</small></div>`; }
     h += card(i);

@@ -10,6 +10,7 @@ Live: https://rm501-code.github.io/macs-aus-2027/
   Every code listed can unlock Costs (each gets its own encrypted copy).
 - Sign-in: codes are names (ryan, dad, mum, bobbi). Signed-in people open on their own view and see their own checklist; Bobbi has no Costs.
 - Map: Timeline → List/Map switch. Leaflet in `vendor/`, Esri light-grey tiles (no key needed), road lines from the OSRM demo server (cached per phone). Stays need `lat`, `lng`, `arrive` (fly/road/ferry).
+- Calendar feeds: `cal.mjs` (run by build.mjs) writes `cal-everyone/mum/dad/ryan/bobbi.ics`. Timeline has a webcal:// subscribe button. No costs/payment/cancel dates in feeds; ideas left out except drives.
 - Icons: `icon-180/192/512.png`.
 
 ## Rules

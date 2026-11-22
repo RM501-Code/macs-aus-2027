@@ -45,6 +45,7 @@ let html = readFileSync("src/app.html", "utf8")
   .replace("/*DATA*/", readFileSync("src/data.js", "utf8"))
   .replace("/*COSTS*/", blob);
 writeFileSync("index.html", html);
+await import("./cal.mjs");
 
 writeFileSync("manifest.webmanifest", JSON.stringify({
   name: "Mac's Australia Adventure 2027", short_name: "Mac's Aus 27",

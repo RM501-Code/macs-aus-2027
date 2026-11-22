@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MacsAus27//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mac's Aus 27
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:p-uk-sg@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+TRANSP:TRANSPARENT
+SUMMARY:✈️ London → Singapore · BA001
+DESCRIPTION:Who: Mum\, Dad\nBooking: Dad's Phone (Trailfinders)\n\nTimes 
+ to add.
+END:VEVENT
+BEGIN:VEVENT
+UID:p-sg-stay@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ PARKROYAL COLLECTION Marina Bay
+DESCRIPTION:Who: Mum\, Dad\nBooking: Dad's Phone (Trailfinders)\n\nMap: h
+ ttps://www.google.com/maps/search/?api=1&query=PARKROYAL%20COLLECTION%20
+ Marina%20Bay%20Singapore
+LOCATION:PARKROYAL COLLECTION Marina Bay Singapore
+URL:https://www.google.com/maps/search/?api=1&query=PARKROYAL%20COLLECTIO
+ N%20Marina%20Bay%20Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:p-sg-syd@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270213T123000Z
+DTEND:20270213T200000Z
+SUMMARY:✈️ Singapore → Sydney · BA015
+DESCRIPTION:Who: Mum\, Dad\nBooking: Dad's Phone (Trailfinders)\n\nOverni
+ ght flight.\n\nMap: https://www.google.com/maps/search/?api=1&query=Sydn
+ ey%20Airport
+LOCATION:Sydney Airport
+URL:https://www.google.com/maps/search/?api=1&query=Sydney%20Airport
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✈️ Singapore → Sydney · BA015
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:syd-1@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270218
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Sydney Apartment
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\nCheck-in 15:00 · check-out 10:00 (lo
+ cal time)\nBooking: Dad's Phone (Airbnb)\n\nAirbnb\, CBD near Darling Ha
+ rbour. Free cancellation until 3pm on 15 Jan\; partial refund until 3pm 
+ on 7 Feb.\nBobbi joins in Sydney as Mum & Dad land (07:00) – check-in 
+ isn't until 3pm\, so ask the host about early bag drop.\n\nMap: https://
+ www.google.com/maps/search/?api=1&query=60%20Bathurst%20Street%2C%20Sydn
+ ey%20NSW%202000
+LOCATION:60 Bathurst Street\, Sydney NSW 2000
+URL:https://www.google.com/maps/search/?api=1&query=60%20Bathurst%20Stree
+ t%2C%20Sydney%20NSW%202000
+END:VEVENT
+BEGIN:VEVENT
+UID:syd-cns@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270218T002500Z
+DTEND:20270218T033000Z
+SUMMARY:✈️ Sydney → Cairns · JQ952
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\nBooking: Ryan's Phone (Booking.com)\n
+ \nJetstar\, direct\, 3h05. Queensland is 1 hour behind Sydney.\n\nMap: h
+ ttps://www.google.com/maps/search/?api=1&query=Sydney%20Airport
+LOCATION:Sydney Airport
+URL:https://www.google.com/maps/search/?api=1&query=Sydney%20Airport
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✈️ Sydney → Cairns · JQ952
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cns-stay@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Cairns Aquarius
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\nBooking: Dad's Phone (Booking.com)\n\
+ nMap: https://www.google.com/maps/search/?api=1&query=Cairns%20Aquarius
+LOCATION:Cairns Aquarius
+URL:https://www.google.com/maps/search/?api=1&query=Cairns%20Aquarius
+END:VEVENT
+BEGIN:VEVENT
+UID:cns-reef@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+TRANSP:TRANSPARENT
+SUMMARY:🐠 Great Barrier Reef + scuba (to book)
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\nNot booked yet\n\nMap: https://www.go
+ ogle.com/maps/search/?api=1&query=Reef%20Fleet%20Terminal%20Cairns
+LOCATION:Reef Fleet Terminal Cairns
+URL:https://www.google.com/maps/search/?api=1&query=Reef%20Fleet%20Termin
+ al%20Cairns
+END:VEVENT
+BEGIN:VEVENT
+UID:cns-daintree@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:🌿 Daintree Rainforest (to book)
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\nNot booked yet\n\nMap: https://www.go
+ ogle.com/maps/search/?api=1&query=Daintree%20Rainforest
+LOCATION:Daintree Rainforest
+URL:https://www.google.com/maps/search/?api=1&query=Daintree%20Rainforest
+END:VEVENT
+BEGIN:VEVENT
+UID:cns-free@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:🌴 Free day in Cairns
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\n\nMap: https://www.google.com/maps/se
+ arch/?api=1&query=Cairns%20Esplanade%20Lagoon
+LOCATION:Cairns Esplanade Lagoon
+URL:https://www.google.com/maps/search/?api=1&query=Cairns%20Esplanade%20
+ Lagoon
+END:VEVENT
+BEGIN:VEVENT
+UID:cns-pro@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270220T235500Z
+DTEND:20270221T012000Z
+SUMMARY:✈️ Cairns → Proserpine · Skytrans
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\nBooking: Ryan's Phone (Booking.com)\n
+ \nSkytrans (QN) FlexFlight\, direct\, 1h25. Cabin bag + checked bag incl
+ uded. Then taxi to Airlie Beach (~35 min).\n\nMap: https://www.google.co
+ m/maps/search/?api=1&query=Cairns%20Airport
+LOCATION:Cairns Airport
+URL:https://www.google.com/maps/search/?api=1&query=Cairns%20Airport
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✈️ Cairns → Proserpine · Skytrans
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:airlie-stay@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Airlie Beach Hotel
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\nBooking: Dad's Phone (Booking.com)\n\
+ nMap: https://www.google.com/maps/search/?api=1&query=Airlie%20Beach%20H
+ otel
+LOCATION:Airlie Beach Hotel
+URL:https://www.google.com/maps/search/?api=1&query=Airlie%20Beach%20Hote
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:r-lhr-pek@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270219T202500Z
+DTEND:20270220T063000Z
+SUMMARY:✈️ London Heathrow → Beijing · CA938
+DESCRIPTION:Who: Ryan\nBooking: Ryan's Phone (Booking.com)\n\n11-hour lay
+ over in Beijing – Great Wall plan.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✈️ London Heathrow → Beijing · CA938
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:r-greatwall@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270220T073000Z
+DTEND:20270220T083000Z
+SUMMARY:🏯 Great Wall of China (to book)
+DESCRIPTION:Who: Ryan\nNot booked yet\n\nBeijing layover: land 14:30\, ba
+ ck at the airport by 22:30. The later landing makes daytime Mutianyu tig
+ ht – Simatai night wall is the backup. Book a Didi back before leaving
+  the wall.\n\nMap: https://www.google.com/maps/search/?api=1&query=Mutia
+ nyu%20Great%20Wall
+LOCATION:Mutianyu Great Wall
+URL:https://www.google.com/maps/search/?api=1&query=Mutianyu%20Great%20Wa
+ ll
+END:VEVENT
+BEGIN:VEVENT
+UID:r-pek-syd@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270220T174000Z
+DTEND:20270221T045000Z
+SUMMARY:✈️ Beijing → Sydney · CA177
+DESCRIPTION:Who: Ryan\nBooking: Ryan's Phone (Booking.com)\n\nMap: https:
+ //www.google.com/maps/search/?api=1&query=Sydney%20Airport
+LOCATION:Sydney Airport
+URL:https://www.google.com/maps/search/?api=1&query=Sydney%20Airport
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✈️ Beijing → Sydney · CA177
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:r-syd-night@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Ibis Sydney Airport
+DESCRIPTION:Who: Ryan\nBooking: Ryan's Phone (Booking.com)\n\nMap: https:
+ //www.google.com/maps/search/?api=1&query=Ibis%20Sydney%20Airport
+LOCATION:Ibis Sydney Airport
+URL:https://www.google.com/maps/search/?api=1&query=Ibis%20Sydney%20Airpo
+ rt
+END:VEVENT
+BEGIN:VEVENT
+UID:ham-ferry@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270222T013500Z
+DTEND:20270222T024500Z
+SUMMARY:⛴️ Ferry: Port of Airlie → Hamilton Island
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\nBooking: Dad's Phone (PDF / email)\n\
+ nRyan lands on Hamilton at 11:10 – he'll be there first.\n\nMap: https
+ ://www.google.com/maps/search/?api=1&query=Port%20of%20Airlie
+LOCATION:Port of Airlie
+URL:https://www.google.com/maps/search/?api=1&query=Port%20of%20Airlie
+END:VEVENT
+BEGIN:VEVENT
+UID:r-syd-ham@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270221T224000Z
+DTEND:20270222T011000Z
+SUMMARY:✈️ Sydney → Hamilton Island · QF578
+DESCRIPTION:Who: Ryan\nBooking: Ryan's Phone (Booking.com)\n\nQantas\, di
+ rect.\n\nMap: https://www.google.com/maps/search/?api=1&query=Hamilton%2
+ 0Island%20Airport
+LOCATION:Hamilton Island Airport
+URL:https://www.google.com/maps/search/?api=1&query=Hamilton%20Island%20A
+ irport
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✈️ Sydney → Hamilton Island · QF578
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ham-stay@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Frangipani Apartments
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nBooking: Ryan's Phone (Booking
+ .com)\n\n🎉 Everyone together from here.\n\nMap: https://www.google.co
+ m/maps/search/?api=1&query=Frangipani%20Hamilton%20Island
+LOCATION:Frangipani Hamilton Island
+URL:https://www.google.com/maps/search/?api=1&query=Frangipani%20Hamilton
+ %20Island
+END:VEVENT
+BEGIN:VEVENT
+UID:ham-reefworld@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+TRANSP:TRANSPARENT
+SUMMARY:🏝️ Activities on Hamilton Island (to book)
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nNot booked yet
+END:VEVENT
+BEGIN:VEVENT
+UID:ham-bne@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270225T050000Z
+DTEND:20270225T064000Z
+SUMMARY:✈️ Hamilton Island → Brisbane · QF1593
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nBooking: Ryan's Phone (Booking
+ .com)\n\nQantas (QantasLink). Seats 16C–16F together. 1h40.\n\nMap: ht
+ tps://www.google.com/maps/search/?api=1&query=Hamilton%20Island%20Airpor
+ t
+LOCATION:Hamilton Island Airport
+URL:https://www.google.com/maps/search/?api=1&query=Hamilton%20Island%20A
+ irport
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✈️ Hamilton Island → Brisbane · QF1593
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bne-stay@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Oaks Brisbane on Margaret Suites
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nBooking: Ryan's Phone (Booking
+ .com)\n\nMap: https://www.google.com/maps/search/?api=1&query=Oaks%20Bri
+ sbane%20on%20Margaret%20Suites
+LOCATION:Oaks Brisbane on Margaret Suites
+URL:https://www.google.com/maps/search/?api=1&query=Oaks%20Brisbane%20on%
+ 20Margaret%20Suites
+END:VEVENT
+BEGIN:VEVENT
+UID:bne-zoo@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:🦘 Australia Zoo (to book)
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nNot booked yet\n\n~1h15 drive 
+ north of Brisbane each way.\n\nMap: https://www.google.com/maps/search/?
+ api=1&query=Australia%20Zoo
+LOCATION:Australia Zoo
+URL:https://www.google.com/maps/search/?api=1&query=Australia%20Zoo
+END:VEVENT
+BEGIN:VEVENT
+UID:car-pickup@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270225T080000Z
+DTEND:20270225T090000Z
+SUMMARY:🚙 Hire car pick-up – Brisbane Airport
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nBooking: Ryan's Phone (Stressf
+ reecarrental.com)\n\nEverything Fleet – Nissan X-Trail or similar (5 s
+ eats\, 2 large + 1 small bag). Off-airport: take the shuttle bus. Unlimi
+ ted km\, full-to-full fuel. Credit card needed for the £256 refundable 
+ deposit (no debit cards). Free cancellation until 48h before pick-up.\n\
+ nMap: https://www.google.com/maps/search/?api=1&query=1392%20Kingsford%2
+ 0Smith%20Drive%2C%20Pinkenba%20QLD%204008
+LOCATION:1392 Kingsford Smith Drive\, Pinkenba QLD 4008
+URL:https://www.google.com/maps/search/?api=1&query=1392%20Kingsford%20Sm
+ ith%20Drive%2C%20Pinkenba%20QLD%204008
+END:VEVENT
+BEGIN:VEVENT
+UID:d1@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:🚗 Drive → Byron Bay
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\n165 km · ~2h\n\n⏰ Clocks ju
+ mp forward 1 hour at the NSW border.\n☕ Coffee: Burleigh Heads\n🍽
+ ️ Lunch: Gold Coast – Burleigh or Currumbin\n👀 Viewpoint: Burleig
+ h Headland walk\, or Point Danger lookout on the QLD/NSW border\n🏄 Qu
+ ick stop: Cabarita Beach for a swim\n\nRoute: https://www.google.com/map
+ s/dir/?api=1&origin=Brisbane%2C%20Australia&destination=Byron%20Bay%2C%2
+ 0Australia&travelmode=driving
+URL:https://www.google.com/maps/dir/?api=1&origin=Brisbane%2C%20Australia
+ &destination=Byron%20Bay%2C%20Australia&travelmode=driving
+END:VEVENT
+BEGIN:VEVENT
+UID:byron-stay@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Byron Quarter Apartments
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nBooking: Ryan's Phone (Booking
+ .com)\n\nMap: https://www.google.com/maps/search/?api=1&query=Byron%20Qu
+ arter%20Apartments%20Byron%20Bay
+LOCATION:Byron Quarter Apartments Byron Bay
+URL:https://www.google.com/maps/search/?api=1&query=Byron%20Quarter%20Apa
+ rtments%20Byron%20Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:d2@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:🚗 Drive → Port Macquarie
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\n390 km · ~4h30–5h\n\n☕ Co
+ ffee: Ballina (photo at the Big Prawn)\n🍽️ Lunch: Yamba (ocean view
+ s) or Coffs Harbour\n👀 Viewpoint: Coffs Harbour Jetty + Muttonbird Is
+ land walk\n🍌 Quick stop: the Big Banana\, Coffs Harbour\n\nRoute: htt
+ ps://www.google.com/maps/dir/?api=1&origin=Byron%20Bay%2C%20Australia&de
+ stination=Port%20Macquarie%2C%20Australia&travelmode=driving
+URL:https://www.google.com/maps/dir/?api=1&origin=Byron%20Bay%2C%20Austra
+ lia&destination=Port%20Macquarie%2C%20Australia&travelmode=driving
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-stay@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Rydges Port Macquarie
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nBooking: Ryan's Phone (Booking
+ .com)\n\nMap: https://www.google.com/maps/search/?api=1&query=Rydges%20P
+ ort%20Macquarie
+LOCATION:Rydges Port Macquarie
+URL:https://www.google.com/maps/search/?api=1&query=Rydges%20Port%20Macqu
+ arie
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-koala@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270301T213000Z
+DTEND:20270301T223000Z
+SUMMARY:🐨 Koala Hospital (to book)
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nNot booked yet\n\nMap: https:/
+ /www.google.com/maps/search/?api=1&query=Koala%20Hospital%20Port%20Macqu
+ arie
+LOCATION:Koala Hospital Port Macquarie
+URL:https://www.google.com/maps/search/?api=1&query=Koala%20Hospital%20Po
+ rt%20Macquarie
+END:VEVENT
+BEGIN:VEVENT
+UID:d3@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270301T223000Z
+DTEND:20270302T033000Z
+SUMMARY:🚗 Drive → Blue Mountains
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\n430 km · ~5h30–6h\n\nAfter 
+ the Koala Hospital (8:30).\n☕ Coffee: Taree\n🍽️ Lunch: Newcastle 
+ – foreshore or Merewether\n👀 Viewpoint: Three Sisters at Echo Point
+  for sunset (right by the hotel)\n🌊 Quick stop: Merewether Ocean Bath
+ s\, Newcastle\n\nRoute: https://www.google.com/maps/dir/?api=1&origin=Po
+ rt%20Macquarie%2C%20Australia&destination=Katoomba%2C%20Australia&travel
+ mode=driving
+URL:https://www.google.com/maps/dir/?api=1&origin=Port%20Macquarie%2C%20A
+ ustralia&destination=Katoomba%2C%20Australia&travelmode=driving
+END:VEVENT
+BEGIN:VEVENT
+UID:bm-stay@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Montblu at Echo Point
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nBooking: Ryan's Phone (Booking
+ .com)\n\nMap: https://www.google.com/maps/search/?api=1&query=Montblu%20
+ Echo%20Point%20Katoomba
+LOCATION:Montblu Echo Point Katoomba
+URL:https://www.google.com/maps/search/?api=1&query=Montblu%20Echo%20Poin
+ t%20Katoomba
+END:VEVENT
+BEGIN:VEVENT
+UID:d4@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:🚗 Drive → Sydney
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\n110 km · ~1h30–2h\n\nDrop t
+ he car at Sydney Airport by 20:00.\n☕ Coffee: Leura village\n👀 View
+ point: Wentworth Falls lookout\n🐨 Quick stop: Featherdale Wildlife Pa
+ rk (on the way\, near Blacktown)\n\nRoute: https://www.google.com/maps/d
+ ir/?api=1&origin=Katoomba%2C%20Australia&destination=Sydney%20Airport%2C
+ %20Australia&travelmode=driving
+URL:https://www.google.com/maps/dir/?api=1&origin=Katoomba%2C%20Australia
+ &destination=Sydney%20Airport%2C%20Australia&travelmode=driving
+END:VEVENT
+BEGIN:VEVENT
+UID:car-drop@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270303T090000Z
+DTEND:20270303T100000Z
+SUMMARY:🚙 Hire car drop-off – Sydney Airport
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nBooking: Ryan's Phone (Stressf
+ reecarrental.com)\n\nReturn full of fuel.\n\nMap: https://www.google.com
+ /maps/search/?api=1&query=338%20King%20Street%2C%20Mascot%20NSW%202020
+LOCATION:338 King Street\, Mascot NSW 2020
+URL:https://www.google.com/maps/search/?api=1&query=338%20King%20Street%2
+ C%20Mascot%20NSW%202020
+END:VEVENT
+BEGIN:VEVENT
+UID:syd-end-p@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Sydney Apartment (to book)
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nNot booked yet\n\nRyan leaves 
+ on Sat 6 Mar.\n\nMap: https://www.google.com/maps/search/?api=1&query=Sy
+ dney%20NSW
+LOCATION:Sydney NSW
+URL:https://www.google.com/maps/search/?api=1&query=Sydney%20NSW
+END:VEVENT
+BEGIN:VEVENT
+UID:r-home@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270306T103000Z
+DTEND:20270307T140000Z
+SUMMARY:✈️ Sydney → Shanghai → Gatwick · China Eastern
+DESCRIPTION:Who: Ryan\nBooking: Ryan's Phone (Booking.com)\n\nMap: https:
+ //www.google.com/maps/search/?api=1&query=Sydney%20Airport
+LOCATION:Sydney Airport
+URL:https://www.google.com/maps/search/?api=1&query=Sydney%20Airport
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✈️ Sydney → Shanghai → Gatwick · China Eastern
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:p-syd-sg@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+TRANSP:TRANSPARENT
+SUMMARY:✈️ Sydney → Singapore · BA016
+DESCRIPTION:Who: Mum\, Dad\nBooking: Dad's Phone (Trailfinders)\n\nLeave 
+ Australia 8 Mar. Times to add.
+END:VEVENT
+BEGIN:VEVENT
+UID:p-sentosa@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+TRANSP:TRANSPARENT
+SUMMARY:🛏️ Shangri-La Rasa Sentosa
+DESCRIPTION:Who: Mum\, Dad\nBooking: Dad's Phone (Trailfinders)\n\nRelaxi
+ ng beach finish.\n\nMap: https://www.google.com/maps/search/?api=1&query
+ =Shangri-La%20Rasa%20Sentosa%20Singapore
+LOCATION:Shangri-La Rasa Sentosa Singapore
+URL:https://www.google.com/maps/search/?api=1&query=Shangri-La%20Rasa%20S
+ entosa%20Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:p-home@macsaus27
+DTSTAMP:20261122T151057Z
+DTSTART:20270311T150000Z
+DTEND:20270311T160000Z
+SUMMARY:✈️ Singapore → London · BA016
+DESCRIPTION:Who: Mum\, Dad\nBooking: Dad's Phone (Trailfinders)\n\nOverni
+ ght flight. Landing time to add.\n\nMap: https://www.google.com/maps/sea
+ rch/?api=1&query=Singapore%20Changi%20Airport
+LOCATION:Singapore Changi Airport
+URL:https://www.google.com/maps/search/?api=1&query=Singapore%20Changi%20
+ Airport
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✈️ Singapore → London · BA016
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
