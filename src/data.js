@@ -13,13 +13,13 @@ const TRIP = {
   people: { mum: "Mum", dad: "Dad", ryan: "Ryan", bobbi: "Bobbi" },
   items: [
     // ================= MUM & DAD: SINGAPORE =================
-    { id: "p-uk-sg", bags: "Checked: ? (BA)", held: "Dad's Phone (Trailfinders)", type: "flight", who: P, status: "booked",
+    { id: "p-uk-sg", bags: "Checked 32kg", held: "Dad's Phone (Trailfinders)", type: "flight", who: P, status: "booked",
       title: "London → Singapore · BA001", date: "2027-02-08", tz: "+00:00",
       notes: "Times to add." },
     { id: "p-sg-stay", lat: 1.2915, lng: 103.8576, arrive: "fly", held: "Dad's Phone (Trailfinders)", paid: true, type: "stay", who: P, status: "booked",
       title: "PARKROYAL COLLECTION Marina Bay", date: "2027-02-09", endDate: "2027-02-13", tz: "+08:00",
       place: "PARKROYAL COLLECTION Marina Bay Singapore" },
-    { id: "p-sg-syd", bags: "Checked: ? (BA)", held: "Dad's Phone (Trailfinders)", type: "flight", who: P, status: "booked",
+    { id: "p-sg-syd", bags: "Checked 32kg", held: "Dad's Phone (Trailfinders)", type: "flight", who: P, status: "booked",
       title: "Singapore → Sydney · BA015", date: "2027-02-13", tz: "+08:00",
       depPlace: "Singapore", depTime: "20:30", depTz: "+08:00",
       arrPlace: "Sydney", arrDate: "2027-02-14", arrTime: "07:00", arrTz: "+11:00",
@@ -173,13 +173,13 @@ const TRIP = {
       place: "Sydney Airport", held: "Ryan's Phone (Booking.com)" },
 
     // ================= MUM & DAD: HOME VIA SENTOSA =================
-    { id: "p-syd-sg", bags: "Checked: ? (BA)", type: "flight", who: P, status: "booked",
+    { id: "p-syd-sg", bags: "Checked 32kg", type: "flight", who: P, status: "booked",
       title: "Sydney → Singapore · BA016", held: "Dad's Phone (Trailfinders)", date: "2027-03-08", tz: "+11:00",
       notes: "Leave Australia 8 Mar. Times to add." },
     { id: "p-sentosa", lat: 1.253, lng: 103.81, arrive: "fly", type: "stay", who: P, status: "booked", held: "Dad's Phone (Trailfinders)",
       title: "Shangri-La Rasa Sentosa", date: "2027-03-08", endDate: "2027-03-11", tz: "+08:00",
       place: "Shangri-La Rasa Sentosa Singapore", notes: "Relaxing beach finish." },
-    { id: "p-home", bags: "Checked: ? (BA)", type: "flight", who: P, status: "booked", held: "Dad's Phone (Trailfinders)",
+    { id: "p-home", bags: "Checked 32kg", type: "flight", who: P, status: "booked", held: "Dad's Phone (Trailfinders)",
       title: "Singapore → London · BA016", date: "2027-03-11", tz: "+08:00",
       depPlace: "Singapore", depTime: "23:00", depTz: "+08:00",
       place: "Singapore Changi Airport", notes: "Overnight flight. Landing time to add." }
