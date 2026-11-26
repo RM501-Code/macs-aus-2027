@@ -13,13 +13,13 @@ const TRIP = {
   people: { mum: "Mum", dad: "Dad", ryan: "Ryan", bobbi: "Bobbi" },
   items: [
     // ================= MUM & DAD: SINGAPORE =================
-    { id: "p-uk-sg", held: "Dad's Phone (Trailfinders)", type: "flight", who: P, status: "booked",
+    { id: "p-uk-sg", bags: "Checked: ? (BA)", held: "Dad's Phone (Trailfinders)", type: "flight", who: P, status: "booked",
       title: "London → Singapore · BA001", date: "2027-02-08", tz: "+00:00",
       notes: "Times to add." },
     { id: "p-sg-stay", lat: 1.2915, lng: 103.8576, arrive: "fly", held: "Dad's Phone (Trailfinders)", paid: true, type: "stay", who: P, status: "booked",
       title: "PARKROYAL COLLECTION Marina Bay", date: "2027-02-09", endDate: "2027-02-13", tz: "+08:00",
       place: "PARKROYAL COLLECTION Marina Bay Singapore" },
-    { id: "p-sg-syd", held: "Dad's Phone (Trailfinders)", type: "flight", who: P, status: "booked",
+    { id: "p-sg-syd", bags: "Checked: ? (BA)", held: "Dad's Phone (Trailfinders)", type: "flight", who: P, status: "booked",
       title: "Singapore → Sydney · BA015", date: "2027-02-13", tz: "+08:00",
       depPlace: "Singapore", depTime: "20:30", depTz: "+08:00",
       arrPlace: "Sydney", arrDate: "2027-02-14", arrTime: "07:00", arrTz: "+11:00",
@@ -31,7 +31,7 @@ const TRIP = {
       checkIn: "15:00", checkOut: "10:00", pay: "2027-01-07", cancel: "2027-01-15", held: "Dad's Phone (Airbnb)",
       place: "60 Bathurst Street, Sydney NSW 2000",
       notes: "Airbnb, CBD near Darling Harbour. Free cancellation until 3pm on 15 Jan; partial refund until 3pm on 7 Feb.\nBobbi joins in Sydney as Mum & Dad land (07:00) – check-in isn't until 3pm, so ask the host about early bag drop." },
-    { id: "syd-cns", type: "flight", who: PB, status: "booked",
+    { id: "syd-cns", bags: "Checked 20kg", type: "flight", who: PB, status: "booked",
       title: "Sydney → Cairns · JQ952", date: "2027-02-18", tz: "+10:00",
       depPlace: "Sydney", depTime: "11:25", depTz: "+11:00",
       arrPlace: "Cairns", arrDate: "2027-02-18", arrTime: "13:30", arrTz: "+10:00",
@@ -55,7 +55,7 @@ const TRIP = {
       title: "Free day in Cairns", date: "2027-02-20", tz: "+10:00", place: "Cairns Esplanade Lagoon" },
 
     // ================= AIRLIE BEACH =================
-    { id: "cns-pro", type: "flight", who: PB, status: "booked",
+    { id: "cns-pro", bags: "Checked 20kg", type: "flight", who: PB, status: "booked",
       title: "Cairns → Proserpine · Skytrans", date: "2027-02-21", tz: "+10:00",
       depPlace: "Cairns", depTime: "09:55", depTz: "+10:00", arrPlace: "Proserpine", arrDate: "2027-02-21", arrTime: "11:20", arrTz: "+10:00",
       place: "Cairns Airport", held: "Ryan's Phone (Booking.com)",
@@ -65,7 +65,7 @@ const TRIP = {
       place: "Airlie Beach Hotel" },
 
     // ================= RYAN ARRIVES =================
-    { id: "r-lhr-pek", type: "flight", who: ["ryan"], status: "booked",
+    { id: "r-lhr-pek", bags: "Checked 23kg", type: "flight", who: ["ryan"], status: "booked",
       title: "London Heathrow → Beijing · CA938", date: "2027-02-19", tz: "+00:00",
       depPlace: "Heathrow", depTime: "20:25", depTz: "+00:00",
       arrPlace: "Beijing", arrDate: "2027-02-20", arrTime: "14:30", arrTz: "+08:00",
@@ -75,7 +75,7 @@ const TRIP = {
       place: "Mutianyu Great Wall",
       notes: "Beijing layover: land 14:30, back at the airport by 22:30. The later landing makes daytime Mutianyu tight – Simatai night wall is the backup. Book a Didi back before leaving the wall.",
       lookup: [["Mutianyu tickets (real-name, passport, up to 30 days ahead – from late Jan)", "official Mutianyu booking / Trip.com"], ["Simatai night tour", "Gubei Water Town website"]] },
-    { id: "r-pek-syd", type: "flight", who: ["ryan"], status: "booked",
+    { id: "r-pek-syd", bags: "Checked 23kg", type: "flight", who: ["ryan"], status: "booked",
       title: "Beijing → Sydney · CA177", date: "2027-02-21", tz: "+11:00",
       depPlace: "Beijing", depTime: "01:40", depTz: "+08:00",
       arrPlace: "Sydney", arrDate: "2027-02-21", arrTime: "15:50", arrTz: "+11:00",
@@ -89,7 +89,7 @@ const TRIP = {
       title: "Ferry: Port of Airlie → Hamilton Island", date: "2027-02-22", time: "11:35", endTime: "12:45", tz: "+10:00",
       place: "Port of Airlie", held: "Dad's Phone (PDF / email)",
       notes: "Ryan lands on Hamilton at 11:10 – he'll be there first." },
-    { id: "r-syd-ham", held: "Ryan's Phone (Booking.com)", type: "flight", who: ["ryan"], status: "booked",
+    { id: "r-syd-ham", bags: "Checked 23kg", held: "Ryan's Phone (Booking.com)", type: "flight", who: ["ryan"], status: "booked",
       title: "Sydney → Hamilton Island · QF578", date: "2027-02-22", tz: "+10:00",
       depPlace: "Sydney", depTime: "09:40", depTz: "+11:00",
       arrPlace: "Hamilton Island", arrDate: "2027-02-22", arrTime: "11:10", arrTz: "+10:00",
@@ -102,7 +102,7 @@ const TRIP = {
       lookup: [["Options incl. Reefworld, Whitehaven Beach, scenic flights", "Hamilton Island / Cruise Whitsundays websites"]] },
 
     // ================= BRISBANE =================
-    { id: "ham-bne", type: "flight", who: ALL, status: "booked",
+    { id: "ham-bne", bags: "Checked 23kg", type: "flight", who: ALL, status: "booked",
       title: "Hamilton Island → Brisbane · QF1593", date: "2027-02-25", tz: "+10:00",
       depPlace: "Hamilton Island", depTime: "15:00", depTz: "+10:00",
       arrPlace: "Brisbane", arrDate: "2027-02-25", arrTime: "16:40", arrTz: "+10:00",
@@ -166,20 +166,20 @@ const TRIP = {
       pay: "2027-01-24", cancel: "2027-01-15",
       place: "653 George St, Haymarket NSW 2000",
       notes: "Airbnb – 2-bedroom apartment in Haymarket, by Central Station and Chinatown.\nArriving ~9pm after dropping the car at the airport at 20:00.\nRyan leaves on Sat 6 Mar." },
-    { id: "r-home", type: "flight", who: ["ryan"], status: "booked",
+    { id: "r-home", bags: "Checked 23kg", type: "flight", who: ["ryan"], status: "booked",
       title: "Sydney → Shanghai → Gatwick · China Eastern", date: "2027-03-06", tz: "+11:00",
       depPlace: "Sydney", depTime: "21:30", depTz: "+11:00",
       arrPlace: "Gatwick", arrDate: "2027-03-07", arrTime: "14:00", arrTz: "+00:00",
       place: "Sydney Airport", held: "Ryan's Phone (Booking.com)" },
 
     // ================= MUM & DAD: HOME VIA SENTOSA =================
-    { id: "p-syd-sg", type: "flight", who: P, status: "booked",
+    { id: "p-syd-sg", bags: "Checked: ? (BA)", type: "flight", who: P, status: "booked",
       title: "Sydney → Singapore · BA016", held: "Dad's Phone (Trailfinders)", date: "2027-03-08", tz: "+11:00",
       notes: "Leave Australia 8 Mar. Times to add." },
     { id: "p-sentosa", lat: 1.253, lng: 103.81, arrive: "fly", type: "stay", who: P, status: "booked", held: "Dad's Phone (Trailfinders)",
       title: "Shangri-La Rasa Sentosa", date: "2027-03-08", endDate: "2027-03-11", tz: "+08:00",
       place: "Shangri-La Rasa Sentosa Singapore", notes: "Relaxing beach finish." },
-    { id: "p-home", type: "flight", who: P, status: "booked", held: "Dad's Phone (Trailfinders)",
+    { id: "p-home", bags: "Checked: ? (BA)", type: "flight", who: P, status: "booked", held: "Dad's Phone (Trailfinders)",
       title: "Singapore → London · BA016", date: "2027-03-11", tz: "+08:00",
       depPlace: "Singapore", depTime: "23:00", depTz: "+08:00",
       place: "Singapore Changi Airport", notes: "Overnight flight. Landing time to add." }

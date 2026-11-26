@@ -18,6 +18,7 @@ function event(i) {
   const lines = [`Who: ${who}`];
   if (i.type === "stay" && i.checkIn) lines.push(`Check-in ${i.checkIn} · check-out ${i.checkOut} (local time)`);
   if (i.type === "drive") lines.push([i.km && `${i.km} km`, i.hrs].filter(Boolean).join(" · "));
+  if (i.bags) lines.push(`Luggage: ${i.bags}`);
   if (i.held) lines.push(`Booking: ${i.held}`);
   if (i.status === "tobook") lines.push("Not booked yet");
   if (i.notes) lines.push("", i.notes);

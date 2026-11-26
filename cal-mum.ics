@@ -9,17 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:p-uk-sg@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 TRANSP:TRANSPARENT
 SUMMARY:✈️ London → Singapore · BA001
-DESCRIPTION:Who: Mum\, Dad\nBooking: Dad's Phone (Trailfinders)\n\nTimes 
- to add.
+DESCRIPTION:Who: Mum\, Dad\nLuggage: Checked: ? (BA)\nBooking: Dad's Phon
+ e (Trailfinders)\n\nTimes to add.
 END:VEVENT
 BEGIN:VEVENT
 UID:p-sg-stay@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
@@ -33,13 +33,13 @@ URL:https://www.google.com/maps/search/?api=1&query=PARKROYAL%20COLLECTIO
 END:VEVENT
 BEGIN:VEVENT
 UID:p-sg-syd@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART:20270213T123000Z
 DTEND:20270213T200000Z
 SUMMARY:✈️ Singapore → Sydney · BA015
-DESCRIPTION:Who: Mum\, Dad\nBooking: Dad's Phone (Trailfinders)\n\nOverni
- ght flight.\n\nMap: https://www.google.com/maps/search/?api=1&query=Sydn
- ey%20Airport
+DESCRIPTION:Who: Mum\, Dad\nLuggage: Checked: ? (BA)\nBooking: Dad's Phon
+ e (Trailfinders)\n\nOvernight flight.\n\nMap: https://www.google.com/map
+ s/search/?api=1&query=Sydney%20Airport
 LOCATION:Sydney Airport
 URL:https://www.google.com/maps/search/?api=1&query=Sydney%20Airport
 BEGIN:VALARM
@@ -50,7 +50,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:syd-1@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270218
 TRANSP:TRANSPARENT
@@ -68,13 +68,14 @@ URL:https://www.google.com/maps/search/?api=1&query=60%20Bathurst%20Stree
 END:VEVENT
 BEGIN:VEVENT
 UID:syd-cns@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART:20270218T002500Z
 DTEND:20270218T033000Z
 SUMMARY:✈️ Sydney → Cairns · JQ952
-DESCRIPTION:Who: Mum\, Dad\, Bobbi\nBooking: Ryan's Phone (Booking.com)\n
- \nJetstar\, direct\, 3h05. Queensland is 1 hour behind Sydney.\n\nMap: h
- ttps://www.google.com/maps/search/?api=1&query=Sydney%20Airport
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\nLuggage: Checked 20kg\nBooking: Ryan'
+ s Phone (Booking.com)\n\nJetstar\, direct\, 3h05. Queensland is 1 hour b
+ ehind Sydney.\n\nMap: https://www.google.com/maps/search/?api=1&query=Sy
+ dney%20Airport
 LOCATION:Sydney Airport
 URL:https://www.google.com/maps/search/?api=1&query=Sydney%20Airport
 BEGIN:VALARM
@@ -85,7 +86,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cns-stay@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270221
 TRANSP:TRANSPARENT
@@ -97,7 +98,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Cairns%20Aquarius
 END:VEVENT
 BEGIN:VEVENT
 UID:cns-reef@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 TRANSP:TRANSPARENT
@@ -110,7 +111,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Reef%20Fleet%20Termin
 END:VEVENT
 BEGIN:VEVENT
 UID:cns-daintree@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 TRANSP:TRANSPARENT
@@ -122,7 +123,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Daintree%20Rainforest
 END:VEVENT
 BEGIN:VEVENT
 UID:cns-free@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 TRANSP:TRANSPARENT
@@ -135,14 +136,14 @@ URL:https://www.google.com/maps/search/?api=1&query=Cairns%20Esplanade%20
 END:VEVENT
 BEGIN:VEVENT
 UID:cns-pro@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART:20270220T235500Z
 DTEND:20270221T012000Z
 SUMMARY:✈️ Cairns → Proserpine · Skytrans
-DESCRIPTION:Who: Mum\, Dad\, Bobbi\nBooking: Ryan's Phone (Booking.com)\n
- \nSkytrans (QN) FlexFlight\, direct\, 1h25. Cabin bag + checked bag incl
- uded. Then taxi to Airlie Beach (~35 min).\n\nMap: https://www.google.co
- m/maps/search/?api=1&query=Cairns%20Airport
+DESCRIPTION:Who: Mum\, Dad\, Bobbi\nLuggage: Checked 20kg\nBooking: Ryan'
+ s Phone (Booking.com)\n\nSkytrans (QN) FlexFlight\, direct\, 1h25. Cabin
+  bag + checked bag included. Then taxi to Airlie Beach (~35 min).\n\nMap
+ : https://www.google.com/maps/search/?api=1&query=Cairns%20Airport
 LOCATION:Cairns Airport
 URL:https://www.google.com/maps/search/?api=1&query=Cairns%20Airport
 BEGIN:VALARM
@@ -153,7 +154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:airlie-stay@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -167,7 +168,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Airlie%20Beach%20Hote
 END:VEVENT
 BEGIN:VEVENT
 UID:ham-ferry@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART:20270222T013500Z
 DTEND:20270222T024500Z
 SUMMARY:⛴️ Ferry: Port of Airlie → Hamilton Island
@@ -179,7 +180,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Port%20of%20Airlie
 END:VEVENT
 BEGIN:VEVENT
 UID:ham-stay@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270225
 TRANSP:TRANSPARENT
@@ -193,7 +194,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Frangipani%20Hamilton
 END:VEVENT
 BEGIN:VEVENT
 UID:ham-reefworld@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 TRANSP:TRANSPARENT
@@ -202,14 +203,14 @@ DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nNot booked yet
 END:VEVENT
 BEGIN:VEVENT
 UID:ham-bne@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART:20270225T050000Z
 DTEND:20270225T064000Z
 SUMMARY:✈️ Hamilton Island → Brisbane · QF1593
-DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nBooking: Ryan's Phone (Booking
- .com)\n\nQantas (QantasLink). Seats 16C–16F together. 1h40.\n\nMap: ht
- tps://www.google.com/maps/search/?api=1&query=Hamilton%20Island%20Airpor
- t
+DESCRIPTION:Who: Mum\, Dad\, Ryan\, Bobbi\nLuggage: Checked 23kg\nBooking
+ : Ryan's Phone (Booking.com)\n\nQantas (QantasLink). Seats 16C–16F tog
+ ether. 1h40.\n\nMap: https://www.google.com/maps/search/?api=1&query=Ham
+ ilton%20Island%20Airport
 LOCATION:Hamilton Island Airport
 URL:https://www.google.com/maps/search/?api=1&query=Hamilton%20Island%20A
  irport
@@ -221,7 +222,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bne-stay@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270227
 TRANSP:TRANSPARENT
@@ -235,7 +236,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Oaks%20Brisbane%20on%
 END:VEVENT
 BEGIN:VEVENT
 UID:bne-zoo@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 TRANSP:TRANSPARENT
@@ -248,7 +249,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Australia%20Zoo
 END:VEVENT
 BEGIN:VEVENT
 UID:car-pickup@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART:20270225T080000Z
 DTEND:20270225T090000Z
 SUMMARY:🚙 Hire car pick-up – Brisbane Airport
@@ -265,7 +266,7 @@ URL:https://www.google.com/maps/search/?api=1&query=1392%20Kingsford%20Sm
 END:VEVENT
 BEGIN:VEVENT
 UID:d1@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -282,7 +283,7 @@ URL:https://www.google.com/maps/dir/?api=1&origin=Brisbane%2C%20Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:byron-stay@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -296,7 +297,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Byron%20Quarter%20Apa
 END:VEVENT
 BEGIN:VEVENT
 UID:d2@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
@@ -312,7 +313,7 @@ URL:https://www.google.com/maps/dir/?api=1&origin=Byron%20Bay%2C%20Austra
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-stay@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
@@ -326,7 +327,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Rydges%20Port%20Macqu
 END:VEVENT
 BEGIN:VEVENT
 UID:pm-koala@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART:20270301T213000Z
 DTEND:20270301T223000Z
 SUMMARY:🐨 Koala Hospital (to book)
@@ -339,7 +340,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Koala%20Hospital%20Po
 END:VEVENT
 BEGIN:VEVENT
 UID:d3@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART:20270301T223000Z
 DTEND:20270302T033000Z
 SUMMARY:🚗 Drive → Blue Mountains
@@ -355,7 +356,7 @@ URL:https://www.google.com/maps/dir/?api=1&origin=Port%20Macquarie%2C%20A
 END:VEVENT
 BEGIN:VEVENT
 UID:bm-stay@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 TRANSP:TRANSPARENT
@@ -369,7 +370,7 @@ URL:https://www.google.com/maps/search/?api=1&query=Montblu%20Echo%20Poin
 END:VEVENT
 BEGIN:VEVENT
 UID:d4@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -385,7 +386,7 @@ URL:https://www.google.com/maps/dir/?api=1&origin=Katoomba%2C%20Australia
 END:VEVENT
 BEGIN:VEVENT
 UID:car-drop@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART:20270303T090000Z
 DTEND:20270303T100000Z
 SUMMARY:🚙 Hire car drop-off – Sydney Airport
@@ -398,7 +399,7 @@ URL:https://www.google.com/maps/search/?api=1&query=338%20King%20Street%2
 END:VEVENT
 BEGIN:VEVENT
 UID:syd-end-p@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -414,17 +415,17 @@ URL:https://www.google.com/maps/search/?api=1&query=653%20George%20St%2C%
 END:VEVENT
 BEGIN:VEVENT
 UID:p-syd-sg@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 TRANSP:TRANSPARENT
 SUMMARY:✈️ Sydney → Singapore · BA016
-DESCRIPTION:Who: Mum\, Dad\nBooking: Dad's Phone (Trailfinders)\n\nLeave 
- Australia 8 Mar. Times to add.
+DESCRIPTION:Who: Mum\, Dad\nLuggage: Checked: ? (BA)\nBooking: Dad's Phon
+ e (Trailfinders)\n\nLeave Australia 8 Mar. Times to add.
 END:VEVENT
 BEGIN:VEVENT
 UID:p-sentosa@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 TRANSP:TRANSPARENT
@@ -438,13 +439,13 @@ URL:https://www.google.com/maps/search/?api=1&query=Shangri-La%20Rasa%20S
 END:VEVENT
 BEGIN:VEVENT
 UID:p-home@macsaus27
-DTSTAMP:20261123T104641Z
+DTSTAMP:20261126T112722Z
 DTSTART:20270311T150000Z
 DTEND:20270311T160000Z
 SUMMARY:✈️ Singapore → London · BA016
-DESCRIPTION:Who: Mum\, Dad\nBooking: Dad's Phone (Trailfinders)\n\nOverni
- ght flight. Landing time to add.\n\nMap: https://www.google.com/maps/sea
- rch/?api=1&query=Singapore%20Changi%20Airport
+DESCRIPTION:Who: Mum\, Dad\nLuggage: Checked: ? (BA)\nBooking: Dad's Phon
+ e (Trailfinders)\n\nOvernight flight. Landing time to add.\n\nMap: https
+ ://www.google.com/maps/search/?api=1&query=Singapore%20Changi%20Airport
 LOCATION:Singapore Changi Airport
 URL:https://www.google.com/maps/search/?api=1&query=Singapore%20Changi%20
  Airport
