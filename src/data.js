@@ -52,9 +52,6 @@ const TRIP = {
       held: "Dad's Phone (GetYourGuide)",
       notes: "Pick-up 09:50 from the Novotel (map button goes to the pick-up point)." },
 
-    { id: "cns-free", icon: "🌴", type: "activity", who: PB, status: "free",
-      title: "Free day in Cairns", date: "2027-02-20", tz: "+10:00", place: "Cairns Esplanade Lagoon" },
-
     // ================= AIRLIE BEACH =================
     { id: "cns-pro", bags: "Checked 20kg", type: "flight", who: PB, status: "booked",
       title: "Cairns → Proserpine · Skytrans", date: "2027-02-21", tz: "+10:00",
