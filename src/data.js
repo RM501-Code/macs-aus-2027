@@ -161,7 +161,7 @@ const TRIP = {
       notes: "Return full of fuel." },
     { id: "syd-end-p", lat: -33.8797, lng: 151.2063, arrive: "road", type: "stay", who: ALL, status: "booked",
       title: "Sydney Accommodation (Airbnb, Haymarket)", date: "2027-03-03", endDate: "2027-03-08", tz: "+11:00",
-      pay: "2027-01-24", cancel: "2027-01-15",
+      pay: "2027-01-24", cancel: "2027-01-15", held: "Ryan's Phone (Airbnb)",
       place: "653 George St, Haymarket NSW 2000",
       notes: "Airbnb – 2-bedroom apartment in Haymarket, by Central Station and Chinatown.\nArriving ~9pm after dropping the car at the airport at 20:00.\nRyan leaves on Sat 6 Mar." },
     { id: "r-home", bags: "Checked 23kg", type: "flight", who: ["ryan"], status: "booked",
