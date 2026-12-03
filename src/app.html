@@ -140,7 +140,7 @@ function timeLine(i){
 }
 function card(i){
   const [sIc, sTxt] = STATUS[i.status];
-  const maps = i.place ? `<a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(i.place)}">📍 Map</a>` : "";
+  const maps = i.place ? `<a class="btn" target="_blank" href="${i.mapUrl || "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(i.place)}">📍 Map</a>` : "";
   const dir = i.type==="drive" ? `<a class="btn" target="_blank" href="https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent((i.from||i.title.split(" → ")[0])+", Australia")}&destination=${encodeURIComponent((i.to||i.title.split(" → ").pop())+", Australia")}&travelmode=driving">🧭 Route</a>` : "";
   const cal = `<a class="btn" href="${calLink(i)}" download="${i.id}.ics">📅 Add to Calendar</a>`;
   const ppl = i.who.map(w => TRIP.people[w]).join(", ");

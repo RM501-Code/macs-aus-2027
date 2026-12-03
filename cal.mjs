@@ -25,7 +25,7 @@ function event(i) {
   const loc = i.type === "drive" ? null : i.place;
   const url = i.type === "drive" && i.from
     ? `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(i.from + ", Australia")}&destination=${encodeURIComponent(i.to + ", Australia")}&travelmode=driving`
-    : loc ? maps(loc) : null;
+    : i.mapUrl ? i.mapUrl : loc ? maps(loc) : null;
   if (url) lines.push("", (i.type === "drive" ? "Route: " : "Map: ") + url);
   const L = ["BEGIN:VEVENT", `UID:${i.id}@macsaus27`, `DTSTAMP:${dt(new Date())}`];
   let s, e;
