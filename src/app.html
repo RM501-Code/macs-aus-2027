@@ -320,9 +320,46 @@ async function applyCode(c){
   return true;
 }
 function signout(){ try{ localStorage.removeItem("famcode"); localStorage.removeItem("me"); }catch(e){} me = null; COSTS = null; who = "all"; go("today"); }
+let costView = ls.get("costView") || "totals";
+function setCostView(v){ costView = v; ls.set("costView", v); render(); }
+// Who pays = whose phone it's booked on (or "payer" on the cost line). When = item.pay date,
+// check-in day for "pay on arrival", otherwise already paid. A cost line can override with "payments": [{date|"paid", gbp}].
+function paymentRows(){
+  const rows = [];
+  Object.values(COSTS).flat().forEach(l => {
+    const it = TRIP.items.find(i => i.id===l.item) || {};
+    const held = (it.held||"").toLowerCase();
+    const payer = l.payer || (held.startsWith("dad") ? "dad" : held.startsWith("ryan") ? "ryan" : held.startsWith("mum") ? "mum" : held.startsWith("bobbi") ? "bobbi" : null);
+    const pays = l.payments || [{ date: it.paid ? "paid" : it.pay || (it.payNote && /arrival|collection/i.test(it.payNote) ? it.date : "paid"), gbp: l.gbp }];
+    pays.forEach(p => rows.push({ date: p.date, gbp: p.gbp, payer, label: l.label.replace(/^[^–]+–\s*/, ""), onArrival: (p.date===it.date && (it.type==="car" ? "pay on collection" : it.payNote && /arrival/i.test(it.payNote) ? "pay on arrival" : "")) || "" }));
+  });
+  return rows;
+}
+function paymentsView(gbp){
+  const all = paymentRows().filter(r => who==="all" || r.payer===who);
+  const up = all.filter(r => r.date!=="paid").sort((a,b) => a.date.localeCompare(b.date));
+  const paid = all.filter(r => r.date==="paid");
+  const sum = a => a.reduce((s,r) => s + (r.gbp||0), 0);
+  const nm = w => w ? TRIP.people[w] : "Who? (tell Ryan)";
+  const people = [...new Set(up.map(r => r.payer))];
+  let h = `<div class="hero" style="position:relative"><button onclick="toggleEye()" aria-label="Show or hide amounts" style="position:absolute;top:14px;right:14px;border:0;background:rgba(255,255,255,.25);color:#fff;border-radius:99px;padding:7px 11px;font-size:15px">${hideAmts?"🙈 Show":"👁 Hide"}</button><div class="big">${gbp(sum(up))}</div><div class="sub">still to pay${who==="all"?"":" by "+TRIP.people[who]} · ${up.length} payment${up.length!==1?"s":""}</div></div>`;
+  if(who==="all" && people.length) h += `<div class="stat" style="margin-bottom:6px">${people.map(w => `<div class="card"><div class="n" style="font-size:20px">${gbp(sum(up.filter(r => r.payer===w)))}</div><div class="l">${nm(w)}</div></div>`).join("")}</div>`;
+  let cur = "";
+  up.forEach(r => {
+    if(r.date !== cur){ cur = r.date; h += `<div class="day">${fmtDay(cur)}<small>${Math.ceil((new Date(cur) - new Date())/864e5)} days</small></div>`; }
+    h += `<div class="card dl"><div><div class="t">${esc(r.label)}</div><div class="meta">${r.payer ? `<span class="tag" style="background:${TINT[r.payer][0]};color:${TINT[r.payer][1]}">${nm(r.payer)}</span>` : `<span class="tag">${nm(null)}</span>`}${r.onArrival ? " "+r.onArrival : ""}</div></div><div class="st"><b>${r.gbp==null?"TBC":gbp(r.gbp)}</b></div></div>`;
+  });
+  if(!up.length) h += `<div class="card meta">Nothing left to pay 🎉</div>`;
+  h += `<h2>✅ Already paid · ${gbp(sum(paid))}</h2><div class="card" onclick="this.classList.toggle('open')"><div class="meta">${paid.length} payment${paid.length!==1?"s":""} · tap to see</div>
+    <div class="cost-lines">${paid.map(r => `<div><span>${r.payer?TRIP.people[r.payer]+" – ":""}${esc(r.label)}</span><span>${r.gbp==null?"TBC":gbp(r.gbp)}</span></div>`).join("")}</div></div>`;
+  return h;
+}
 async function costs(){
   if(!COSTS) return signinView();
-  const gbp = n => hideAmts ? "£ ••••" : "£" + n.toLocaleString("en-GB");
+  const gbp = n => { n = Math.round(n*100)/100; return hideAmts ? "£ ••••" : "£" + n.toLocaleString("en-GB", n % 1 ? {minimumFractionDigits:2, maximumFractionDigits:2} : {}); };
+  const sw = `<div style="display:flex;background:var(--soft);border-radius:10px;padding:3px;margin-bottom:12px">${[["totals","💷 Totals"],["payments","📆 Payments"]].map(([k,l]) =>
+    `<button onclick="setCostView('${k}')" style="flex:1;border:0;border-radius:8px;padding:8px;font-size:14px;${costView===k?"background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.1);font-weight:600":"background:none;color:var(--muted)"}">${l}</button>`).join("")}</div>`;
+  if(costView==="payments") return sw + paymentsView(gbp);
   let total = 0, tbcAll = 0;
   // each cost line links to a timeline item ("item": id) → sorted by when it happens, new lines slot in automatically
   const when = l => (TRIP.items.find(i => i.id===l.item) || {}).date || l.date || "9999";
@@ -334,7 +371,7 @@ async function costs(){
       <div class="meta">${!lines.length ? "Nothing yet" : `${lines.length} item${lines.length!==1?"s":""}${tbc?` · ${tbc} TBC`:""} · tap for breakdown`}</div>
       <div class="cost-lines">${lines.map(l => `<div><span>${esc(l.label)}</span><span>${l.gbp==null?"TBC":gbp(l.gbp)}</span></div>`).join("") || "<div><span class='meta'>Nothing yet</span></div>"}</div></div>`;
   }).join("");
-  return `<div class="hero" style="position:relative"><button onclick="toggleEye()" aria-label="Show or hide amounts" style="position:absolute;top:14px;right:14px;border:0;background:rgba(255,255,255,.25);color:#fff;border-radius:99px;padding:7px 11px;font-size:15px">${hideAmts?"🙈 Show":"👁 Hide"}</button><div class="big">${gbp(total)}</div><div class="sub">known so far${tbcAll?` · ${tbcAll} still TBC`:""}</div></div>${rows}
+  return sw + `<div class="hero" style="position:relative"><button onclick="toggleEye()" aria-label="Show or hide amounts" style="position:absolute;top:14px;right:14px;border:0;background:rgba(255,255,255,.25);color:#fff;border-radius:99px;padding:7px 11px;font-size:15px">${hideAmts?"🙈 Show":"👁 Hide"}</button><div class="big">${gbp(total)}</div><div class="sub">known so far${tbcAll?` · ${tbcAll} still TBC`:""}</div></div>${rows}
     <p class="meta" style="text-align:center">All in GBP.</p>`;
 }
 
