@@ -326,12 +326,13 @@ function setCostView(v){ costView = v; ls.set("costView", v); render(); }
 // check-in day for "pay on arrival", otherwise already paid. A cost line can override with "payments": [{date|"paid", gbp}].
 function paymentRows(){
   const rows = [];
-  Object.values(COSTS).flat().forEach(l => {
+  Object.entries(COSTS).filter(([k]) => !k.startsWith("_")).flatMap(([k,v]) => v).forEach(l => {
     const it = TRIP.items.find(i => i.id===l.item) || {};
     const held = (it.held||"").toLowerCase();
     const payer = l.payer || (held.startsWith("dad") ? "dad" : held.startsWith("ryan") ? "ryan" : held.startsWith("mum") ? "mum" : held.startsWith("bobbi") ? "bobbi" : null);
     const pays = l.payments || [{ date: it.paid ? "paid" : it.pay || (it.payNote && /arrival|collection/i.test(it.payNote) ? it.date : "paid"), gbp: l.gbp }];
-    pays.forEach(p => rows.push({ date: p.date, gbp: p.gbp, payer, label: l.label.replace(/^[^–]+–\s*/, ""), onArrival: (p.date===it.date && (it.type==="car" ? "pay on collection" : it.payNote && /arrival/i.test(it.payNote) ? "pay on arrival" : "")) || "" }));
+    const card = l.card || ((COSTS._cards||{})[payer]) || "";
+    pays.forEach(p => rows.push({ date: p.date, gbp: p.gbp, payer, card, label: l.label.replace(/^[^–]+–\s*/, ""), onArrival: (p.date===it.date && (it.type==="car" ? "pay on collection" : it.payNote && /arrival/i.test(it.payNote) ? "pay on arrival" : "")) || "" }));
   });
   return rows;
 }
@@ -347,7 +348,7 @@ function paymentsView(gbp){
   let cur = "";
   up.forEach(r => {
     if(r.date !== cur){ cur = r.date; h += `<div class="day">${fmtDay(cur)}<small>${Math.ceil((new Date(cur) - new Date())/864e5)} days</small></div>`; }
-    h += `<div class="card dl"><div><div class="t">${esc(r.label)}</div><div class="meta">${r.payer ? `<span class="tag" style="background:${TINT[r.payer][0]};color:${TINT[r.payer][1]}">${nm(r.payer)}</span>` : `<span class="tag">${nm(null)}</span>`}${r.onArrival ? " "+r.onArrival : ""}</div></div><div class="st"><b>${r.gbp==null?"TBC":gbp(r.gbp)}</b></div></div>`;
+    h += `<div class="card dl"><div><div class="t">${esc(r.label)}</div><div class="meta">${r.payer ? `<span class="tag" style="background:${TINT[r.payer][0]};color:${TINT[r.payer][1]}">${nm(r.payer)}</span>` : `<span class="tag">${nm(null)}</span>`}${r.onArrival ? " "+r.onArrival : ""}${r.card ? `<div>💳 ${esc(r.card)}</div>` : ""}</div></div><div class="st"><b>${r.gbp==null?"TBC":gbp(r.gbp)}</b></div></div>`;
   });
   if(!up.length) h += `<div class="card meta">Nothing left to pay 🎉</div>`;
   h += `<h2>✅ Already paid · ${gbp(sum(paid))}</h2><div class="card" onclick="this.classList.toggle('open')"><div class="meta">${paid.length} payment${paid.length!==1?"s":""} · tap to see</div>
@@ -363,7 +364,7 @@ async function costs(){
   let total = 0, tbcAll = 0;
   // each cost line links to a timeline item ("item": id) → sorted by when it happens, new lines slot in automatically
   const when = l => (TRIP.items.find(i => i.id===l.item) || {}).date || l.date || "9999";
-  const rows = Object.entries(COSTS).map(([cat, lines]) => {
+  const rows = Object.entries(COSTS).filter(([k]) => !k.startsWith("_")).map(([cat, lines]) => {
     lines = [...lines].sort((a,b) => when(a).localeCompare(when(b)));
     const sum = lines.reduce((s,l) => s + (l.gbp||0), 0), tbc = lines.filter(l => l.gbp==null).length;
     total += sum; tbcAll += tbc;
