@@ -129,7 +129,7 @@ const TRIP = {
       title: "Byron Bay Accommodation (Byron Quarter)", date: "2027-02-27", endDate: "2027-03-01", tz: "+11:00",
       place: "Byron Quarter Apartments Byron Bay" },
     { id: "byron-surf", icon: "🏄", type: "activity", who: ALL, status: "booked",
-      title: "Surfing lesson", date: "2027-02-28", tz: "+11:00", pay: "2027-02-24",
+      title: "Surfing lesson", date: "2027-02-28", tz: "+11:00", pay: "2027-02-24", held: "Ryan's Phone (GetYourGuide)",
       place: "4/70 Shirley St, Byron Bay NSW 2481",
       notes: "Meeting point: 4/70 Shirley St, Byron Bay." },
     { id: "d2", type: "drive", who: ALL, status: "idea",
