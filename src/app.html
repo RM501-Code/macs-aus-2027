@@ -80,7 +80,7 @@ const COSTS_BLOB = /*COSTS*/;
 </script>
 <script>
 const ICON = {flight:"✈️",stay:"🛏️",drive:"🚗",car:"🚙",activity:"⭐",ferry:"⛴️"};
-const STATUS = {booked:["✅","Booked"],details:["❓","Booked – details needed"],tobook:["⚠️","Still to book"],idea:["💡","Idea"],free:["","Free time"]};
+const STATUS = {booked:["✅","Booked"],details:["❓","Booked – details needed"],tobook:["⚠️","Still to book"],idea:["💡","Idea"],requested:["⏳","Requested – waiting to hear back"],free:["","Free time"]};
 const ls = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 let who = ls.get("who") || "all";
 let tab = ls.get("tab") || "today";
@@ -225,7 +225,7 @@ function timelineList(){
   const calUrl = "webcal://" + location.host + location.pathname.replace(/index\.html$/,"") + "cal-" + feed + ".ics";
   let h = `<a class="btn" style="width:100%;justify-content:center;padding:11px;margin-bottom:6px;background:var(--hero);color:#fff;border-color:var(--hero)" href="${calUrl}">📅 Add ${nm} to my Calendar</a>
     <p class="meta" style="text-align:center;margin:0 0 10px">Stays, flights, transfers + activities, with maps. Updates automatically.</p>
-    <div class="legend"><span>✅ booked</span><span>❓ need details</span><span>⚠️ to book</span><span>💡 idea</span></div>`, cur = "";
+    <div class="legend"><span>✅ booked</span><span>❓ need details</span><span>⚠️ to book</span><span>⏳ requested</span><span>💡 idea</span></div>`, cur = "";
   // fill every day: a day with nothing on it gets "<Place> – Nothing booked", place taken from that night's stay
   const stays = list.filter(i => i.type==="stay");
   const placeOn = d => { const st = stays.find(x => x.date<=d && x.endDate>d) || stays.find(x => x.endDate===d);
@@ -258,7 +258,7 @@ function todo(){
     `<button onclick="setTodo('${k}')" style="flex:1;border:0;border-radius:8px;padding:8px;font-size:14px;${todoView===k?"background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.1);font-weight:600":"background:none;color:var(--muted)"}">${l}</button>`).join("")}</div>`;
   const list = all.filter(i => todoView==="travel" ? isT(i) : !isT(i));
   const g = (s, t) => { const x = list.filter(i => i.status===s); return x.length ? `<h2>${t} · ${x.length}</h2>` + x.map(card).join("") : ""; };
-  return sw + (g("tobook","⚠️ Still to book") + g("details","❓ Booked – Ryan needs details") + g("idea","💡 Ideas") || `<div class="empty">All sorted 🎉</div>`);
+  return sw + (g("tobook","⚠️ Still to book") + g("requested","⏳ Requested – waiting to hear back") + g("details","❓ Booked – Ryan needs details") + g("idea","💡 Ideas") || `<div class="empty">All sorted 🎉</div>`);
 }
 
 

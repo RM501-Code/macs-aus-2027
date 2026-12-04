@@ -10,7 +10,7 @@ const addDay = d => { const x = new Date(d + "T12:00:00Z"); x.setUTCDate(x.getUT
 const esc = s => String(s).replace(/\\/g, "\\\\").replace(/[,;]/g, m => "\\" + m).replace(/\n/g, "\\n");
 const fold = l => { const out = []; let b = Buffer.from(l); while (b.length > 73) { let n = 73; while ((b[n] & 0xc0) === 0x80) n--; out.push(b.subarray(0, n).toString()); b = Buffer.concat([Buffer.from(" "), b.subarray(n)]); } out.push(b.toString()); return out.join("\r\n"); };
 const maps = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
-const STATUS = { tobook: " (to book)", details: "", booked: "", idea: "", free: "" };
+const STATUS = { tobook: " (to book)", requested: " (requested)", details: "", booked: "", idea: "", free: "" };
 
 function event(i) {
   const who = Object.keys(TRIP.people).filter(w => i.who.includes(w)).map(w => TRIP.people[w]).join(", ");
@@ -21,6 +21,7 @@ function event(i) {
   if (i.bags) lines.push(`Luggage: ${i.bags}`);
   if (i.held) lines.push(`Booking: ${i.held}`);
   if (i.status === "tobook") lines.push("Not booked yet");
+  if (i.status === "requested") lines.push("Requested – waiting to hear back");
   if (i.notes) lines.push("", i.notes);
   const loc = i.type === "drive" ? null : i.place;
   const url = i.type === "drive" && i.from

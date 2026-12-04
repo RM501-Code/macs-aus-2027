@@ -95,10 +95,9 @@ const TRIP = {
     { id: "ham-stay", lat: -20.353, lng: 148.956, arrive: "ferry", held: "Ryan's Phone (Booking.com)", pay: "2027-01-20", cancel: "2027-01-22", type: "stay", who: ALL, status: "booked",
       title: "Hamilton Island Accommodation (Frangipani)", date: "2027-02-22", endDate: "2027-02-25", tz: "+10:00",
       place: "Frangipani Hamilton Island", notes: "🎉 Everyone together from here." },
-    { id: "ham-heart", icon: "🛩️", type: "activity", who: ["dad", "bobbi"], status: "tobook",
+    { id: "ham-heart", icon: "🛩️", type: "activity", who: ["dad", "bobbi"], status: "requested",
       title: "Heart Reef Scenic Flight", date: "2027-02-23", tz: "+10:00", place: "Hamilton Island Airport",
-      notes: "Scenic flight over Heart Reef and the Whitsundays.",
-      lookup: [["Heart Reef scenic flights (seaplane or helicopter) from Hamilton Island", "Hamilton Island website / Air Whitsunday"]] },
+      notes: "Scenic flight over Heart Reef and the Whitsundays. Requested – waiting for the operator to confirm." },
 
     // ================= BRISBANE =================
     { id: "ham-bne", bags: "Checked 23kg", type: "flight", who: ALL, status: "booked",

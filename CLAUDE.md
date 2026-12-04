@@ -19,4 +19,4 @@ Live: https://rm501-code.github.io/macs-aus-2027/
   if it's missing, `build.mjs` recovers it by decrypting the existing blob – uses the first code given (e.g. ryan).
   Delete `src/costs.json` again after building.
 - Costs JSON keys starting "_" are settings, not categories: "_cards" maps payer → card name (e.g. ryan → Chase Credit Card). A line can also have "card", "payer", "payments".
-- All costs in GBP. Each cost line has "item": <timeline id> so the Costs tab sorts by date – always set it on new lines. Statuses: booked ✅ / details ❓ / tobook ⚠️ / idea 💡 / free (free time, no icon, not in To-do). Activities get their own `icon` emoji.
+- All costs in GBP. Each cost line has "item": <timeline id> so the Costs tab sorts by date – always set it on new lines. Statuses: booked ✅ / details ❓ / tobook ⚠️ / idea 💡 / requested ⏳ (asked, awaiting confirmation) / free (free time, no icon, not in To-do). Activities get their own `icon` emoji.
