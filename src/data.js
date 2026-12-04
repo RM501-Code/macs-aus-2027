@@ -111,7 +111,7 @@ const TRIP = {
       title: "Brisbane Accommodation (Oaks on Margaret)", date: "2027-02-25", endDate: "2027-02-27", tz: "+10:00",
       place: "Oaks Brisbane on Margaret Suites" },
     { id: "bne-zoo", icon: "🦘", type: "activity", who: ALL, status: "booked",
-      title: "Australia Zoo", date: "2027-02-26", time: "10:00", tz: "+10:00", place: "Australia Zoo",
+      title: "Australia Zoo", date: "2027-02-26", time: "10:00", tz: "+10:00", place: "Australia Zoo", held: "Ryan's Phone (Files app)",
       notes: "🐨 Koala exhibit at 10:00.\n~1h15 drive north of Brisbane – leave by about 8:30." },
 
     // ================= ROAD TRIP =================
