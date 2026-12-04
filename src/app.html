@@ -230,6 +230,9 @@ function timelineList(){
   const stays = list.filter(i => i.type==="stay");
   const placeOn = d => { const st = stays.find(x => x.date<=d && x.endDate>d) || stays.find(x => x.endDate===d);
     return st ? st.title.replace(/ Accommodation.*$/,"").replace(/ \(.*$/,"") : null; };
+  const goneHome = (w, d) => { const f = TRIP.items.filter(i => i.type==="flight" && i.who.includes(w) && /→ [^·]*(London|Gatwick)/.test(i.title)).map(i => i.date).sort().pop(); return f && d >= f; };
+  const pills = d => { const ws = new Set(stays.filter(x => x.date<=d && x.endDate>d).flatMap(x => x.who).filter(w => !goneHome(w, d)));
+    return Object.keys(TRIP.people).filter(w => ws.has(w) && (who==="all" || w===who)).map(w => `<span class="tag" style="background:${TINT[w][0]};color:${TINT[w][1]}">${TRIP.people[w]}</span>`).join(""); };
   const dates = new Set(list.map(i => i.date));
   let last = list.reduce((m,i) => (i.endDate && i.endDate > m) ? i.endDate : (i.date > m ? i.date : m), list[0].date);
   const flights = list.filter(i => i.type==="flight"), lf = flights[flights.length-1];
@@ -238,7 +241,7 @@ function timelineList(){
   list.sort((a,b) => sk(a).localeCompare(sk(b)));
   list.forEach(i => {
     if(i.date !== cur){ cur = i.date; h += `<div class="day">${fmtDay(cur)}<small>${i.tz ? gmt(i.tz) : ""}</small></div>`; }
-    if(i.gap){ const pl = placeOn(i.date); h += `<div class="card item" style="background:var(--soft);border-style:dashed;box-shadow:none"><div class="ic" style="background:#fff">🌤️</div><div class="body"><div class="t" style="font-weight:500">${esc(pl ? pl+" – Nothing booked" : "Nothing booked")}</div><div class="meta">Free day</div></div></div>`; return; }
+    if(i.gap){ const pl = placeOn(i.date); h += `<div class="card item" style="background:var(--soft);border-style:dashed;box-shadow:none"><div class="ic" style="background:#fff">🌤️</div><div class="body"><div class="t" style="font-weight:500">${esc(pl ? pl+" – Nothing booked" : "Nothing booked")}</div><div class="meta">Free day</div><div>${pills(i.date)}</div></div></div>`; return; }
     h += card(i);
   });
   return h + `<p class="meta" style="text-align:center;margin-top:20px">Tap any card for details, map + calendar.<br>All times are local, with the offset from UK time.</p>`;
