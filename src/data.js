@@ -110,10 +110,9 @@ const TRIP = {
     { id: "bne-stay", lat: -27.473, lng: 153.027, arrive: "fly", held: "Ryan's Phone (Booking.com)", payNote: "Pay on arrival", cancel: "2027-02-23", type: "stay", who: ALL, status: "booked",
       title: "Brisbane Accommodation (Oaks on Margaret)", date: "2027-02-25", endDate: "2027-02-27", tz: "+10:00",
       place: "Oaks Brisbane on Margaret Suites" },
-    { id: "bne-zoo", icon: "🦘", type: "activity", who: ALL, status: "tobook",
-      title: "Australia Zoo", date: "2027-02-26", tz: "+10:00", place: "Australia Zoo",
-      notes: "~1h15 drive north of Brisbane each way.",
-      lookup: [["Tickets + opening hours", "australiazoo.com.au"]] },
+    { id: "bne-zoo", icon: "🦘", type: "activity", who: ALL, status: "booked",
+      title: "Australia Zoo", date: "2027-02-26", time: "10:00", tz: "+10:00", place: "Australia Zoo",
+      notes: "🐨 Koala exhibit at 10:00.\n~1h15 drive north of Brisbane – leave by about 8:30." },
 
     // ================= ROAD TRIP =================
     { id: "car-pickup", type: "car", who: ALL, status: "booked",
