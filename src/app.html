@@ -306,9 +306,12 @@ async function decryptOne(code, B){
   const out = await crypto.subtle.decrypt({name:"AES-GCM", iv:b64(B.iv)}, key, b64(B.data));
   return JSON.parse(new TextDecoder().decode(out));
 }
+// whole pounds only: every amount is rounded UP to the next pound when costs are unlocked
+const roundUp = c => { Object.entries(c).forEach(([k,v]) => { if(!k.startsWith("_")) v.forEach(l => {
+  if(l.gbp!=null) l.gbp = Math.ceil(l.gbp - 1e-9); (l.payments||[]).forEach(p => { if(p.gbp!=null) p.gbp = Math.ceil(p.gbp - 1e-9); }); }); }); return c; };
 async function decrypt(code){
   code = code.trim().toLowerCase();
-  for(const B of COSTS_BLOB){ try{ return await decryptOne(code, B); }catch(e){} }
+  for(const B of COSTS_BLOB){ try{ return roundUp(await decryptOne(code, B)); }catch(e){} }
   throw new Error("no");
 }
 let COSTS = null;
