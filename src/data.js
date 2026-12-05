@@ -95,9 +95,11 @@ const TRIP = {
     { id: "ham-stay", lat: -20.353, lng: 148.956, arrive: "ferry", held: "Ryan's Phone (Booking.com)", pay: "2027-01-20", cancel: "2027-01-22", type: "stay", who: ALL, status: "booked",
       title: "Hamilton Island Accommodation (Frangipani)", date: "2027-02-22", endDate: "2027-02-25", tz: "+10:00",
       place: "Frangipani Hamilton Island", notes: "🎉 Everyone together from here." },
-    { id: "ham-heart", icon: "🛩️", type: "activity", who: ["dad", "bobbi"], status: "requested",
-      title: "Heart Reef Scenic Flight", date: "2027-02-23", tz: "+10:00", place: "Hamilton Island Airport",
-      notes: "Scenic flight over Heart Reef and the Whitsundays. Requested – waiting for the operator to confirm." },
+    { id: "ham-heart", icon: "🛩️", type: "activity", who: ["dad", "bobbi"], status: "booked",
+      title: "Heart Reef Scenic Flight", date: "2027-02-23", time: "08:00", tz: "+10:00",
+      place: "Hamilton Island Air, Hamilton Island", held: "Dad's Email (Hamilton Island Air)",
+      pay: "2027-02-22", cancel: "2027-02-22",
+      notes: "Heart Reef & Whitehaven Express. Check in by 08:00 at Hamilton Island Air (#55 on the island map), flight departs 08:15.\nNeeds at least 4 passengers to go ahead.\nCard is pre-authorised 24h before. Free cancellation until 24h before; 50% fee if cancelled by 5:30pm the day before; 100% on the day or if you choose not to fly due to weather.\nLuggage: 1 carry-on bag max 10kg." },
 
     // ================= BRISBANE =================
     { id: "ham-bne", bags: "Checked 23kg", type: "flight", who: ALL, status: "booked",
