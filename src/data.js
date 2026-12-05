@@ -97,7 +97,7 @@ const TRIP = {
       place: "Frangipani Hamilton Island", notes: "🎉 Everyone together from here." },
     { id: "ham-heart", icon: "🛩️", type: "activity", who: ["dad", "bobbi"], status: "booked",
       title: "Heart Reef Scenic Flight", date: "2027-02-23", time: "08:00", tz: "+10:00",
-      place: "Hamilton Island Air, Hamilton Island", held: "Dad's Email (Hamilton Island Air)",
+      place: "Hamilton Island Air, Hamilton Island", held: "Ryan's Email (Hamilton Island Air)",
       pay: "2027-02-22", cancel: "2027-02-22",
       notes: "Heart Reef & Whitehaven Express. Check in by 08:00 at Hamilton Island Air (#55 on the island map), flight departs 08:15.\nNeeds at least 4 passengers to go ahead.\nCard is pre-authorised 24h before. Free cancellation until 24h before; 50% fee if cancelled by 5:30pm the day before; 100% on the day or if you choose not to fly due to weather.\nLuggage: 1 carry-on bag max 10kg." },
 
