@@ -326,7 +326,7 @@ function signinView(){
 async function signin(e){
   e.preventDefault(); const c = $("#code").value.trim().toLowerCase();
   if(!(await applyCode(c))){ $("#err").textContent = "That code didn't work – try again."; return; }
-  who = me; go("today");
+  who = me === "ryan" ? "all" : me; go("today");
 }
 async function applyCode(c){
   try{ COSTS = await decrypt(c); }catch(e){ COSTS = null; }
@@ -493,7 +493,7 @@ document.querySelector("h1").addEventListener("click", () => {
   if(m){ await applyCode(decodeURIComponent(m[1]).toLowerCase()); history.replaceState(null, "", location.pathname + location.search); }
   const saved = ls.get("famcode");
   if(saved){ try{ COSTS = await decrypt(saved); }catch(e){} }
-  if(me) who = me;                       // signed in → open on your own view every time
+  if(me) who = me === "ryan" ? "all" : me;   // Ryan opens on Everyone; others on their own view                       // signed in → open on your own view every time
   if((tab === "costs" && !COSTS) || tab === "info") tab = "today";
   render();
 })();
